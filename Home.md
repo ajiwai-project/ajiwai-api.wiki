@@ -1,0 +1,1 @@
+ajiwai-api wiki
